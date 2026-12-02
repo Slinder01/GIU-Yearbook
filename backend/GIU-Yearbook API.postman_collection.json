@@ -1,0 +1,460 @@
+{
+  "info": {
+    "_postman_id": "f390cd0a-a02f-4443-a06b-486eff7a2fb1",
+    "name": "GIU-Yearbook API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48649657"
+  },
+  "item": [
+    {
+      "name": "Get Students",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create Student",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "pm.test('201 Created', () => pm.response.to.have.status(201));\r",
+              "pm.test('returns the new student with an id', () => {\r",
+              " const sent = JSON.parse(pm.request.body.raw);\r",
+              " const student = pm.response.json().data;\r",
+              " pm.expect(student.id).to.be.a('number');\r",
+              " pm.expect(student.name).to.eql(sent.name);\r",
+              " pm.collectionVariables.set('studentId', student.id); // the next requests use it\r",
+              "});\r",
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Hana Mostafa \",\r\n  \"faculty\": \"Design\",\r\n  \"classYear\": 2028,\r\n  \"quote\": \"Done.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseURL}}/students",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get one",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students/2",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Edit",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": " { \"name\": \"Maya Hassan\", \"faculty\": \"Business\",\r\n\"classYear\": 2027, \"quote\": \"Ship it.\" }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseURL}}/students/2",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "change one",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"featured\": true }\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseURL}}/students/2",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Invalid",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseURL}}/students",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students/4",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students/4",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Filter",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students?faculty=Design&per_page=50",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ],
+          "query": [
+            {
+              "key": "faculty",
+              "value": "Design"
+            },
+            {
+              "key": "per_page",
+              "value": "50"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students?search=maya",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ],
+          "query": [
+            {
+              "key": "search",
+              "value": "maya"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Sort",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students?sort=name&per_page=10",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ],
+          "query": [
+            {
+              "key": "sort",
+              "value": "name"
+            },
+            {
+              "key": "per_page",
+              "value": "10"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Page 1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students?page=1&per_page=3",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "1"
+            },
+            {
+              "key": "per_page",
+              "value": "3"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Page 2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students?page=2&per_page=3",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "2"
+            },
+            {
+              "key": "per_page",
+              "value": "3"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Bad sort",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students?sort=password",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ],
+          "query": [
+            {
+              "key": "sort",
+              "value": "password"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Bad per page",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students?per_page=500 ",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ],
+          "query": [
+            {
+              "key": "per_page",
+              "value": "500 "
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Photo Upload",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "",
+              "type": "file",
+              "uuid": "f137c89b-dca7-48fc-bb27-14d3edffb54c",
+              "value": null
+            },
+            {
+              "key": "photo",
+              "type": "file",
+              "uuid": "0bde10b5-1621-44ca-9cee-5e2bca92115e",
+              "src": "/C:/Users/User/Pictures/1522719854966-5107e6d8dfe6dee8de8a9015b6b8d33c.png"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseURL}}/students/1/photo",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "1",
+            "photo"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          "pm.request.headers.upsert({ key: 'Accept', value: 'application/json' });\r",
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseURL",
+      "value": ""
+    },
+    {
+      "key": "studentId",
+      "value": ""
+    },
+    {
+      "key": "page1Ids",
+      "value": ""
+    }
+  ]
+}

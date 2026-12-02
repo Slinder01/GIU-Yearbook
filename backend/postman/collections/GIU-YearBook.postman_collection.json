@@ -1,0 +1,91 @@
+{
+  "info": {
+    "_postman_id": "a7c88af9-52d3-4719-b71c-f34de70d2e29",
+    "name": "GIU-YearBook",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "{{baseURL}}/students/1/photo",
+      "id": "2542773c-8d5a-43ad-b0cb-653306b20e46",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "",
+              "type": "file",
+              "uuid": "f137c89b-dca7-48fc-bb27-14d3edffb54c",
+              "src": [],
+              "disabled": true
+            },
+            {
+              "key": "photo",
+              "type": "file",
+              "uuid": "0bde10b5-1621-44ca-9cee-5e2bca92115e",
+              "src": []
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseURL}}/students/1/photo",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "1",
+            "photo"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students/1/photo",
+      "id": "f303128f-55f6-46ad-9e45-2678d85c0211",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "",
+              "type": "file",
+              "uuid": "f137c89b-dca7-48fc-bb27-14d3edffb54c",
+              "src": [],
+              "disabled": true
+            },
+            {
+              "key": "photo",
+              "type": "file",
+              "uuid": "0bde10b5-1621-44ca-9cee-5e2bca92115e",
+              "src": []
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseURL}}/students/1/photo",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "1",
+            "photo"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

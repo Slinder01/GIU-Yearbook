@@ -1,0 +1,947 @@
+{
+  "info": {
+    "_postman_id": "a1b9bea7-1f30-42d2-9527-5b3ed12a0cf6",
+    "name": "New Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "{{baseURL}}/students/1/photo",
+      "id": "9245ae13-de04-4b3e-bd28-18d9084c44d1",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "",
+              "type": "file",
+              "uuid": "f137c89b-dca7-48fc-bb27-14d3edffb54c",
+              "src": [],
+              "disabled": true
+            },
+            {
+              "key": "photo",
+              "type": "file",
+              "uuid": "0bde10b5-1621-44ca-9cee-5e2bca92115e",
+              "src": []
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseURL}}/students/1/photo",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "1",
+            "photo"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students/1/{{photo}}",
+      "id": "8ebc7ce3-893b-445f-aaad-0a00587acff5",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "",
+              "type": "file",
+              "uuid": "f137c89b-dca7-48fc-bb27-14d3edffb54c",
+              "src": [],
+              "disabled": true
+            },
+            {
+              "key": "photo",
+              "type": "file",
+              "uuid": "0bde10b5-1621-44ca-9cee-5e2bca92115e",
+              "src": []
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseURL}}/students/1/{{photo}}",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "1",
+            "{{photo}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students/1/photo",
+      "id": "23cc9815-8660-431f-b965-b8cd78fdba32",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "",
+              "type": "file",
+              "uuid": "f137c89b-dca7-48fc-bb27-14d3edffb54c",
+              "src": [],
+              "disabled": true
+            },
+            {
+              "key": "photo",
+              "type": "file",
+              "uuid": "0bde10b5-1621-44ca-9cee-5e2bca92115e",
+              "src": []
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseURL}}/students/1/photo",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "1",
+            "photo"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students/1/text",
+      "id": "38c545fb-1ccf-4802-89fc-7ab164beb777",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "",
+              "type": "file",
+              "uuid": "f137c89b-dca7-48fc-bb27-14d3edffb54c",
+              "src": []
+            },
+            {
+              "key": "txt",
+              "type": "text",
+              "uuid": "0bde10b5-1621-44ca-9cee-5e2bca92115e",
+              "value": "IDK"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseURL}}/students/1/text",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "1",
+            "text"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students/1/photo",
+      "id": "c5df6fdc-c73f-4f9e-878b-34afacf4efc0",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "",
+              "type": "file",
+              "uuid": "f137c89b-dca7-48fc-bb27-14d3edffb54c",
+              "src": []
+            },
+            {
+              "key": "photo",
+              "type": "file",
+              "uuid": "0bde10b5-1621-44ca-9cee-5e2bca92115e",
+              "src": []
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseURL}}/students/1/photo",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "1",
+            "photo"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students?per_page=500 ",
+      "id": "c51408e9-6402-4cef-8ecf-15478392b45a",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students?per_page=500 ",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ],
+          "query": [
+            {
+              "key": "per_page",
+              "value": "500 "
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students?sort=password",
+      "id": "6f722dfb-23f8-4304-acdf-5598bbb70b36",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students?sort=password",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ],
+          "query": [
+            {
+              "key": "sort",
+              "value": "password"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students?page=2&per_page=3",
+      "id": "6dba03fa-65d4-44bd-996b-b8383267fc75",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students?page=2&per_page=3",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "2"
+            },
+            {
+              "key": "per_page",
+              "value": "3",
+              "uuid": "fb60084e-13ae-4262-b8f4-ec5bee54c09b"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students?sort=name&per_page=10",
+      "id": "aa2dbb1b-a9fa-4e9d-80ad-3dd640e35e9d",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students?sort=name&per_page=10",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ],
+          "query": [
+            {
+              "key": "sort",
+              "value": "name",
+              "uuid": "99510d89-0f61-46bf-b154-369ed0342e4e"
+            },
+            {
+              "key": "per_page",
+              "value": "10",
+              "uuid": "fb60084e-13ae-4262-b8f4-ec5bee54c09b"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students?search=maya",
+      "id": "279a3ee9-d22c-4bbd-9bb0-2d8f08297067",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students?search=maya",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ],
+          "query": [
+            {
+              "key": "search",
+              "value": "maya",
+              "uuid": "104a599d-d65f-4ea2-a00a-6791ad96e199"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students?faculty=Design&per_page=50",
+      "id": "8aad61c4-d5eb-4802-b9c1-dd91a4144c14",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students?faculty=Design&per_page=50",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ],
+          "query": [
+            {
+              "key": "faculty",
+              "value": "Design"
+            },
+            {
+              "key": "per_page",
+              "value": "50",
+              "uuid": "c40a5fc7-88de-4886-b604-a893cab4fe8f"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students/4",
+      "id": "68dc65e2-ba64-4b30-8ea8-7d4ef8080b3e",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students/4",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students/1/photo",
+      "id": "1bc7884f-5cdb-43fb-987f-a8810c250f8e",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "",
+              "type": "file",
+              "uuid": "f137c89b-dca7-48fc-bb27-14d3edffb54c",
+              "src": [],
+              "disabled": true
+            },
+            {
+              "key": "photo",
+              "type": "file",
+              "uuid": "0bde10b5-1621-44ca-9cee-5e2bca92115e",
+              "src": []
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseURL}}/students/1/photo",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "1",
+            "photo"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseUrl}}/students",
+      "id": "fe4a984c-91c0-493b-8c8c-10679824b2bc",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/students",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students",
+      "id": "52d0cbbd-ac52-4fca-b903-bd8c2f77183d",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students",
+      "id": "36803e22-834d-4aee-8b9d-4d1bdeff1567",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students",
+      "id": "0fb26c09-7605-4fec-bc22-1b068649c764",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/students",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students",
+      "id": "9072c31f-a75e-4d81-b7a1-dfd4e5d6105e",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Omar Nasr\",\r\n  \"faculty\": \"Design\",\r\n  \"classYear\": 2027,\r\n  \"quote\": \"Make it.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseURL}}/students",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students",
+      "id": "061e4e2c-19a9-4b4b-a801-0737a66a060f",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Omar Nasr\",\r\n  \"faculty\": \"Design\",\r\n  \"classYear\": 2027,\r\n  \"quote\": \"Make it.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseURL}}/students",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students",
+      "id": "e23d57de-19e7-499f-a9a5-913366a4c7c8",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Maya Hassan\",\r\n  \"faculty\": \"Design\",\r\n  \"classYear\": 2027,\r\n  \"quote\": \"Ship it.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseURL}}/students",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students",
+      "id": "38b508db-81fb-47ad-a652-d31272298e54",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Omar Farouk \",\r\n  \"faculty\": \"Engineering\",\r\n  \"classYear\": 2026,\r\n  \"quote\": \"fady ana?.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseURL}}/students",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students",
+      "id": "8173e7c4-a976-447f-a273-f8dc703b949b",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Omar Farouk \",\r\n  \"faculty\": \"Engineering\",\r\n  \"classYear\": 2026,\r\n  \"quote\": \"fady ana?.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseURL}}/students",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students",
+      "id": "8bb5ce2a-b698-4313-87db-77dcc3bae036",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Lina Adel \",\r\n  \"faculty\": \"Informatics\",\r\n  \"classYear\": 2028,\r\n  \"quote\": \"amshy wara kol student leh?\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseURL}}/students",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students",
+      "id": "5f6edecc-7abb-451f-a1fc-5a1971ca8ce6",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Karim Nabil\",\r\n  \"faculty\": \"Business\",\r\n  \"classYear\": 2027,\r\n  \"quote\": \"hmm\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseURL}}/students",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students",
+      "id": "43fb100c-e3da-4067-8fc5-3579b393d71e",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Youssef Tarek \",\r\n  \"faculty\": \"Engineering\",\r\n  \"classYear\": 2028,\r\n  \"quote\": \"hmmm\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseURL}}/students",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students/1/photo",
+      "id": "a6363528-7e9d-4f55-b896-0e37e3f32424",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "",
+              "type": "file",
+              "uuid": "f137c89b-dca7-48fc-bb27-14d3edffb54c",
+              "src": [],
+              "disabled": true
+            },
+            {
+              "key": "photo",
+              "type": "file",
+              "uuid": "0bde10b5-1621-44ca-9cee-5e2bca92115e",
+              "src": []
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseURL}}/students/1/photo",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "1",
+            "photo"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students/1/{{photo}}",
+      "id": "35c1be74-2b6f-4506-8475-1ce648accd07",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "",
+              "type": "file",
+              "uuid": "f137c89b-dca7-48fc-bb27-14d3edffb54c",
+              "src": [],
+              "disabled": true
+            },
+            {
+              "key": "photo",
+              "type": "file",
+              "uuid": "0bde10b5-1621-44ca-9cee-5e2bca92115e",
+              "src": []
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseURL}}/students/1/{{photo}}",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "1",
+            "{{photo}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{baseURL}}/students/1/photo",
+      "id": "03ab010f-a186-402f-ab8b-00479372f000",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "",
+              "type": "file",
+              "uuid": "f137c89b-dca7-48fc-bb27-14d3edffb54c",
+              "src": [],
+              "disabled": true
+            },
+            {
+              "key": "photo",
+              "type": "file",
+              "uuid": "0bde10b5-1621-44ca-9cee-5e2bca92115e",
+              "src": []
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseURL}}/students/1/photo",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "students",
+            "1",
+            "photo"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "80f92d56-fc00-4c78-b86c-8a8593a93050",
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "764592e8-e344-464a-b9f6-3145bfc18a22",
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          "// Always ask for JSON. Without this header Laravel answers a bad POST with a\r",
+          "// REDIRECT to an HTML page instead of a 422 JSON error.\r",
+          "pm.request.headers.upsert({ key: 'Accept', value: 'application/json' });"
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "id": "76e27830-94a6-4aea-aeb8-08e4a2ab9887",
+      "key": "baseUrl",
+      "value": ""
+    },
+    {
+      "id": "4f4a171a-6460-4acb-9500-6ceb179e73cf",
+      "key": "studentId",
+      "value": ""
+    },
+    {
+      "id": "f4ab44e4-3121-457d-8a54-d2098b1901ed",
+      "key": "page1Ids",
+      "value": "",
+      "type": "default"
+    }
+  ]
+}
